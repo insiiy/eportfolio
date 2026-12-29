@@ -3,275 +3,300 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#a84f35">
 <title>A216554_Insiya_Rimaniza_Project2 | e-Portfolio</title>
-<meta name="description" content="Mobile Programming e-Portfolio: Lab 1 to Lab 5, Project 1 and Project 2.">
-
-<script>
-// ============================================================
-//  PASTE YOUR LINKS HERE (between the "quotes")
-//  any YouTube link works: youtu.be/..., watch?v=... or /shorts/
-// ============================================================
-const LINKS = {
-  lab1: "https://youtu.be/1RRD-usVuJA",
-  lab2: "https://youtu.be/0iFIUdVShQQ",
-  lab3: "https://youtu.be/ERWPkw3sres",
-  lab4: "https://youtu.be/JS55kdIX_Yk",
-  lab5: "https://youtu.be/LV62Jdgg3EA",
-  project1: "https://youtu.be/vHGpxEaapuA",
-  project2: "https://youtu.be/CgZQZ52RE8s",
-
-  project1GitHub: "https://github.com/insiiy/A216554_Rimaniza_Project1",
-  project2GitHub: "https://github.com/insiiy/A216554_Rimaniza_Project2",
-
-  // lab folder or GitHub link for each lab
-  lab1Folder: "https://drive.google.com/file/d/1CuH7_5U4mwVbY6BLohW6oZ0zQ-bjK9NO/view",
-  lab2Folder: "https://drive.google.com/file/d/14PfXL4Ec-ToDtZwiZSwADrLXxv0X-sRI/view",
-  lab3Folder: "",
-  lab4Folder: "https://drive.google.com/file/d/1y1x37TJcuzunkm2PU6zxFbODnbnMANEM/view?usp=sharing",
-  lab5Folder: "https://drive.google.com/file/d/1Lw-kMPNL9QRTjY-MtuKEMKdQLyvJ60st/view"
-};
-// SCREENSHOTS: put them in the "images" folder with these names:
-//   lab1-1.png  lab1-2.png  ...  lab5-2.png
-//   project1-1.png to project1-3.png   project2-1.png to project2-4.png
-// ============================================================
-</script>
-
+<meta name="description" content="Insiya's Mobile Programming e-Portfolio featuring KindFund, Labs 1–5, and Projects 1 and 2.">
 <style>
-:root{--bg:#fff8f3;--card:#fff;--ink:#33201a;--soft:#6d544b;--line:#ecd9cf;--main:#a8432c;--tint:#fde9e0;--sdg:#e5243b}
+:root{
+  --bg:#fbf7f1;--paper:#fffdf9;--white:#fff;--ink:#30231e;--muted:#79675e;
+  --terracotta:#a84f35;--terracotta-dark:#793923;--peach:#f5ded2;--peach-light:#fff0e8;
+  --cream:#f4eadb;--sage:#dce8d9;--sage-ink:#365b43;--line:#eadbd0;
+  --shadow:0 4px 14px rgba(78,45,30,.045);--radius:14px;--max:1160px;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;text-wrap:balance}
-a{color:var(--main)} a:focus-visible,summary:focus-visible{outline:3px solid var(--sdg);outline-offset:3px}
-nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;padding-block:10px}
-nav a{padding:7px 12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);border-radius:8px;white-space:nowrap}
-nav a:hover{background:var(--tint)}
-#home{padding:64px 0 48px}
-#home h1{font-size:clamp(2.1rem,5.5vw,3.4rem);margin:0 0 14px}
-.lead{font-size:1.15rem;max-width:62ch;margin:0 0 30px;color:var(--soft)}
-.profile{display:grid;grid-template-columns:3fr 2fr;gap:28px;align-items:start}
-dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 22px} dt{color:var(--soft)} dd{margin:0;font-weight:600}
-.sdg{background:var(--sdg);color:#fff;border-radius:12px;padding:22px 24px}
-.sdg strong{display:block;font:700 1.5rem Georgia,serif;margin-bottom:6px} .sdg p{margin:0}
-h3.goals{margin:34px 0 8px} .goals+ul{margin:0;padding-left:22px;max-width:70ch}
-section{padding:52px 0;border-top:1px solid var(--line)}
-h2{font-size:2rem;margin:0 0 8px} .intro{margin:0 0 26px;color:var(--soft);max-width:66ch}
-.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
-.jump a{display:block;padding:6px 14px;background:var(--tint);border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
-.entry{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:26px;display:grid;grid-template-columns:3fr 2fr;gap:8px 30px}
-.entry header{grid-column:1/-1;margin-bottom:12px} .entry>*{min-width:0}
-.num{margin:0;color:var(--main);font-weight:700} .entry h3{font-size:1.6rem;margin:0} .desc{margin:4px 0 0;color:var(--soft)}
-.video{aspect-ratio:16/9;background:var(--tint);border-radius:10px;overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--soft)}
-.video iframe{width:100%;height:100%;border:0}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:16px}
-figure{margin:0} .wide{grid-column:1/-1} figure img{display:block;width:100%;max-height:340px;object-fit:contain;background:var(--tint);border-radius:8px;cursor:zoom-in}
-figcaption{font-size:14px;line-height:1.4;color:var(--soft);margin-top:6px}
-.todo{border:2px dashed var(--main);border-radius:8px;padding:14px;font-size:14px}
-.reflect h4{margin:0 0 4px;font-size:1rem} .reflect p{margin:0 0 16px} .reflect ul{margin:0 0 16px;padding-left:20px} .reflect li{margin-bottom:5px}
-.links{font-weight:600} .btn{display:inline-block;background:var(--main);color:#fff;text-decoration:none;padding:10px 20px;border-radius:8px} .btn:hover{background:#8a3421}
-.text>*{max-width:70ch} .text h3{margin:26px 0 6px;font-size:1.25rem} .text p{margin:0 0 12px}
-table{border-collapse:collapse;width:100%;background:var(--card)} th,td{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid var(--line)} th{width:28%} thead th{background:var(--tint)}
-.scroll{overflow-x:auto}
-footer{background:var(--ink);color:#fbeae2;padding:26px 0;font-size:15px} footer p{margin:0}
-#checkbar{background:#fff3c4;border-bottom:2px solid #c99a00;padding:12px 22px;font-size:15px}
-@media(max-width:760px){.entry,.profile{grid-template-columns:1fr} .entry{padding:18px} #home{padding-top:40px} section{padding:38px 0} nav a{padding:7px 9px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Segoe UI",system-ui,-apple-system,sans-serif}
+a{color:var(--terracotta-dark);text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--terracotta);outline-offset:4px}
+img,iframe{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;letter-spacing:-.025em}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.35rem,5vw,3.7rem);font-weight:500;line-height:1.04;letter-spacing:-.055em}
+h1 em{color:var(--terracotta);font-weight:500}
+h2{font-size:clamp(2rem,3.6vw,3rem);font-weight:500;color:var(--terracotta-dark);margin-bottom:12px}
+h3{font-size:1.5rem;margin-bottom:8px}
+.skip{position:absolute;top:-60px;left:16px;background:white;padding:10px;z-index:30}
+.skip:focus{top:10px}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(251,247,241,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--terracotta-dark);font-weight:800;letter-spacing:-.04em;font-size:1.2rem;white-space:nowrap}
+.brand-mark{width:34px;height:34px;border-radius:50%;background:var(--terracotta);color:#fff;display:grid;place-items:center;font-family:Arial,sans-serif;font-size:19px}
+nav ul{display:flex;gap:25px;list-style:none;margin:0;padding:0}
+nav a{display:block;text-decoration:none;color:var(--muted);font-size:.9rem;font-weight:650;padding:25px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current=location]{color:var(--terracotta-dark);border-color:var(--terracotta)}
+.hero{position:relative;overflow:hidden;padding:58px 0 54px;background:linear-gradient(135deg,#fffaf4 0%,#f8e9df 100%);border-bottom:1px solid var(--line)}
+.hero:after{display:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr);align-items:center;gap:62px;position:relative;z-index:1}
+.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--terracotta);margin-bottom:20px}
+.hero-copy>p:not(.eyebrow){max-width:650px;color:var(--muted);font-size:1.05rem;line-height:1.8}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 21px;border-radius:100px;background:var(--terracotta);color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;border:1px solid var(--terracotta);transition:.18s ease}
+.button:hover{background:var(--terracotta-dark);color:#fff;transform:translateY(-2px)}
+.button.secondary{background:rgba(255,255,255,.7);color:var(--terracotta-dark);border-color:#dfc2b4}
+.button.secondary:hover{background:#fff}
+.profile{background:rgba(255,253,249,.94);border:1px solid #ead5c9;border-radius:16px;padding:22px;box-shadow:0 5px 18px rgba(91,51,33,.06)}
+.profile-heading{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+
+.profile h2{font:750 1.15rem "Segoe UI",sans-serif;color:var(--ink);margin:0}
+.profile dl{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin:0}
+.profile dl div{padding:11px 0;border-bottom:1px solid var(--line);min-width:0}
+.profile dl div:first-child,.profile dl div:last-child{grid-column:1/-1}
+dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800}
+dd{margin:4px 0 0;font-size:.91rem;font-weight:700;overflow-wrap:anywhere}
+.sdg{margin-top:19px;padding:17px 18px;background:var(--sage);color:var(--sage-ink);border-radius:16px;border-left:4px solid #729477}
+.sdg strong{display:block;font-size:.9rem;margin-bottom:4px}.sdg p{font-size:.86rem;line-height:1.55;margin:0}
+.learning{padding:22px 0 0;color:var(--muted);font-size:.9rem}
+.learning strong{color:var(--terracotta-dark)}
+section.content{padding:58px 0;border-bottom:1px solid var(--line)}
+section.content:nth-of-type(even){background:rgba(255,253,249,.62)}
+.section-head{max-width:760px;margin-bottom:32px}
+.section-head p{color:var(--muted);line-height:1.75;margin:0}
+.section-kicker{font-size:.75rem;color:var(--terracotta);font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:10px}
+.jump{display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:0 0 30px;list-style:none}
+.jump a{display:block;padding:7px 14px;background:var(--peach-light);border:1px solid #efd8cb;border-radius:100px;text-decoration:none;font-size:.84rem;font-weight:700;color:var(--terracotta-dark)}
+.jump a:hover{background:var(--peach)}
+.cards{display:grid;gap:25px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:100px}
+.card-head{padding:21px 24px 16px;border-bottom:1px solid #f0e4dc;background:linear-gradient(110deg,#fffdf9,#fff7f1)}
+.card-top{display:flex;align-items:center;gap:12px;margin-bottom:9px}
+.tag{display:inline-flex;padding:5px 12px;border-radius:100px;background:var(--peach);color:var(--terracotta-dark);font-size:.75rem;font-weight:800}
+.card-head h3{margin:0;font-size:1.65rem}
+.card-head .description{margin:8px 0 0;color:var(--muted);font-size:.94rem}
+.card-body{padding:26px 30px 30px}
+.media-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.media-title{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--terracotta-dark);margin-bottom:12px}
+.video{position:relative;aspect-ratio:16/9;border-radius:16px;background:#382a24;overflow:hidden;display:grid;place-items:center;color:#fff0e8}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-empty{text-align:center;padding:20px;font-size:.88rem;color:#f9e8df}
+.video-empty strong{display:block;margin-bottom:5px}
+.video-link{display:inline-block;margin-top:10px;font-size:.87rem;font-weight:700;text-decoration:none}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.gallery.single{grid-template-columns:1fr;max-width:390px;margin:auto}
+.gallery.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shot{height:clamp(190px,25vw,300px);display:grid;place-items:center;padding:9px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#fff0e8,#f7eee3);overflow:hidden;text-decoration:none}
+.shot img{width:100%;height:100%;object-fit:contain;transition:transform .2s}
+.shot:hover img{transform:scale(1.025)}
+.shot-empty{text-align:center;color:var(--muted);font-size:.78rem;overflow-wrap:anywhere;padding:8px}
+.shot-empty strong{display:block;color:var(--terracotta-dark);margin-bottom:5px}
+figcaption{text-align:center;color:var(--muted);font-size:.79rem;line-height:1.45;margin-top:8px}
+.reflection{margin-top:25px;padding:20px 22px;background:#fbf2eb;border-left:3px solid #cf8b6f;border-radius:0 14px 14px 0}
+.reflection h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--terracotta);margin:0 0 7px}
+.reflection p{margin:0;font-size:.92rem;line-height:1.75}
+.resource-link{margin-top:17px;font-size:.88rem;font-weight:700}
+.project-card{border-top:4px solid #c77b5f}
+.project-overview{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:26px}
+.info-panel{padding:20px;background:#fff9f4;border:1px solid #f0e1d7;border-radius:16px}
+.info-panel h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--terracotta);margin:0 0 8px}
+.info-panel p{font-size:.9rem;line-height:1.7;color:var(--muted);margin:0}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.feature-list li{position:relative;padding-left:21px;font-size:.9rem;line-height:1.6}
+.feature-list li:before{content:"✓";position:absolute;left:0;top:0;color:var(--terracotta);font-weight:900}
+.project-reflection{margin-top:24px}
+.repo-row{display:flex;gap:11px;flex-wrap:wrap;margin-top:20px}
+.journey{padding:24px;background:#fff9f4;border:1px solid #ead6ca;border-radius:22px;border-left:5px solid var(--terracotta)}
+.journey p{margin:0;font-size:1.03rem;line-height:1.9;max-width:1000px}
+.journey-points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.journey-point{background:rgba(255,255,255,.72);border:1px solid #eadbd0;border-radius:15px;padding:17px}
+.journey-point strong{display:block;color:var(--terracotta-dark);margin-bottom:4px;font-size:.9rem}
+.journey-point span{font-size:.83rem;color:var(--muted)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.skill{padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:17px}
+.skill-icon{width:34px;height:34px;border-radius:11px;background:var(--peach-light);display:grid;place-items:center;color:var(--terracotta);font-weight:900;margin-bottom:13px}
+.skill h3{font:750 1rem "Segoe UI",sans-serif;color:var(--terracotta-dark);margin-bottom:7px}
+.skill p{font-size:.86rem;color:var(--muted);line-height:1.6;margin:0}
+.resource-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.resource-box{padding:25px;background:var(--paper);border:1px solid var(--line);border-radius:19px}
+.resource-box h3{font:750 1.05rem "Segoe UI",sans-serif;color:var(--terracotta-dark);margin-bottom:13px}
+.resource-box ul{margin:0;padding-left:19px}
+.resource-box li{margin:8px 0;font-size:.88rem;overflow-wrap:anywhere}
+.resource-box p{font-size:.88rem;color:var(--muted);line-height:1.7;margin:0 0 12px}
+footer{padding:28px 0;background:#382820;color:#f9e9df;font-size:.84rem}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+dialog{border:0;border-radius:18px;padding:16px;width:min(94vw,900px);max-height:92vh;background:#fffdf9;color:var(--ink);box-shadow:0 25px 70px #0006}
+dialog::backdrop{background:#21150fcc}
+.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:12px}
+.dialog-head p{font-weight:700;margin:0}
+.dialog-close{border:1px solid var(--line);border-radius:100px;padding:8px 14px;background:#fff;color:var(--terracotta-dark);font:inherit;cursor:pointer}
+dialog img{max-height:78vh;margin:auto;object-fit:contain}
+@media(max-width:900px){.hero-grid{gap:30px}.media-grid{gap:20px}.card-body{padding:23px}.card-head{padding:23px}.skill-grid{grid-template-columns:repeat(2,1fr)}nav ul{gap:15px}}
+@media(max-width:720px){.wrap{width:min(100% - 32px,var(--max))}.nav{align-items:flex-start;flex-direction:column;gap:0;padding-top:12px}.site-header nav{width:100%;overflow-x:auto}.site-header nav ul{gap:20px}.site-header nav a{padding:9px 0 12px}.hero{padding:48px 0}.hero-grid{grid-template-columns:1fr}.profile{padding:22px}.content{padding:52px 0!important}.media-grid,.project-overview,.resource-grid{grid-template-columns:1fr}.journey-points{grid-template-columns:1fr}.gallery .shot{height:clamp(190px,55vw,300px)}}
+@media(max-width:440px){.profile dl{grid-template-columns:1fr}.profile dl div:first-child,.profile dl div:last-child{grid-column:auto}.skill-grid{grid-template-columns:1fr}.card-body{padding:18px}.card-head{padding:20px}.project-overview{gap:12px}.jump{gap:7px}.jump a{font-size:.78rem;padding:6px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap">
-  <a href="#home">Home</a><a href="#labs">Labs</a><a href="#projects">Projects</a><a href="#reflection">Reflection</a><a href="#skills">Skills</a><a href="#resources">Resources</a>
-</div></nav>
-
-<header id="home"><div class="wrap">
-  <h1>Insiya binti Juzar Ali</h1>
-  <p class="lead">I am a computer science student at UKM. This page collects my Mobile Programming work, from my first Compose screen to KindFund, a donation app that uses a database, the cloud, a web API and phone sensors.</p>
-  <div class="profile">
-    <dl>
-      <dt>Matric No.</dt><dd>A216554</dd>
-      <dt>Programme</dt><dd>Computer Science (Software)</dd>
-      <dt>Class</dt><dd>3DIP-CS, Set 3</dd>
-      <dt>Course</dt><dd>Mobile Programming (TK2323/TM2213)</dd>
-      <dt>Instructor</dt><dd>Dr. Rimaniza Zainal Abidin</dd>
-      <dt>Portfolio title</dt><dd style="overflow-wrap:anywhere">A216554_Insiya_Rimaniza_Project2</dd>
-    </dl>
-    <div class="sdg"><strong>SDG 1: No Poverty</strong><p>I chose this goal because many people want to help, but do not know who needs it or where to start.</p></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">♥</span> KindFund <span style="font-weight:500;color:var(--muted);font-size:.85rem">e-Portfolio</span></a>
+    <nav aria-label="Main navigation"><ul>
+      <li><a href="#home">Home</a></li><li><a href="#labs">Labs</a></li><li><a href="#projects">Projects</a></li><li><a href="#reflection">Reflection</a></li><li><a href="#skills">Skills</a></li><li><a href="#resources">Resources</a></li>
+    </ul></nav>
   </div>
-  <h3 class="goals">Learning goals</h3>
-  <ul>
-    <li>Build Android screens with Kotlin and Jetpack Compose that are easy to use</li>
-    <li>Save and share data in the right place, on the phone or in the cloud</li>
-    <li>Understand my code well enough to explain it and change it live</li>
-  </ul>
-</div></header>
+</header>
 
-<main>
-<section id="labs"><div class="wrap">
-  <h2>Labs</h2>
-  <p class="intro">Five labs, all built around KindFund. Each one has a video, screenshots and what I learned.</p>
-  <ul class="jump"><li><a href="#lab1">Lab 1: UI</a></li><li><a href="#lab2">Lab 2: Interaction</a></li><li><a href="#lab3">Lab 3: Material Design</a></li><li><a href="#lab4">Lab 4: Navigation</a></li><li><a href="#lab5">Lab 5: Room</a></li></ul>
-  
-    <article class="entry" id="lab1">
-      <header><p class="num">Lab 1</p><h3>UI</h3><p class="desc">The first KindFund home screen, built with Jetpack Compose.</p></header>
-      <div class="media"><div class="video" data-video="lab1" data-title="Lab 1 UI video"></div><div class="shots"><figure data-shot><img src="images/lab1-1.png" alt="Home screen layout" loading="lazy"><figcaption>Home screen layout</figcaption></figure><figure data-shot><img src="images/lab1-2.png" alt="Programme card on the home screen" loading="lazy"><figcaption>Programme card on the home screen</figcaption></figure></div></div>
-      <div class="reflect"><h4>Reflection</h4><p>I learned to build a screen from small composables such as Text, Image, Card, Row and Column instead of dragging views. The hard part was spacing, because the order of modifiers changes the result. After this lab I started planning a screen as rows and columns before typing any code.</p>
-      <p class="links"><a data-link="lab1Folder">Open the Lab 1 folder</a></p></div>
-    </article>
-    <article class="entry" id="lab2">
-      <header><p class="num">Lab 2</p><h3>Interaction</h3><p class="desc">Buttons and text input that react when the user taps or types.</p></header>
-      <div class="media"><div class="video" data-video="lab2" data-title="Lab 2 Interaction video"></div><div class="shots"><figure data-shot><img src="images/lab2-1.png" alt="Search bar added after the demo (shown in the final app)" loading="lazy"><figcaption>Search bar added after the demo (shown in the final app)</figcaption></figure><figure data-shot><img src="images/lab2-2.png" alt="Programme details opened with one tap" loading="lazy"><figcaption>Programme details opened with one tap</figcaption></figure></div></div>
-      <div class="reflect"><h4>Reflection</h4><p>My video shows the first version, which had a help request box. After the demo I was asked to change it to a search bar. I used remember and mutableStateOf to keep the search text, so when I type, the value changes and Compose updates the screen by itself. Making the change live helped me understand state better than only following the lab steps.</p>
-      <p class="links"><a data-link="lab2Folder">Open the Lab 2 folder</a></p></div>
-    </article>
-    <article class="entry" id="lab3">
-      <header><p class="num">Lab 3</p><h3>Material Design</h3><p class="desc">One colour scheme and one set of text styles for the whole app.</p></header>
-      <div class="media"><div class="video" data-video="lab3" data-title="Lab 3 Material Design video"></div><div class="shots"><figure data-shot><img src="images/lab3-1.png" alt="Dark theme" loading="lazy"><figcaption>Dark theme</figcaption></figure><figure data-shot><img src="images/lab3-2.png" alt="Light theme" loading="lazy"><figcaption>Light theme</figcaption></figure></div></div>
-      <div class="reflect"><h4>Reflection</h4><p>I followed one colour from Color.kt, into Theme.kt, then onto the screen. I also found that writing fontSize directly on a Text overrides the theme, so changing Type.kt looked like it did nothing. Now I know to check for that first when a theme change does not show.</p>
-      <p class="links"><a data-link="lab3Folder">Open the Lab 3 folder</a></p></div>
-    </article>
-    <article class="entry" id="lab4">
-      <header><p class="num">Lab 4</p><h3>Navigation</h3><p class="desc">Several screens connected with Navigation Compose.</p></header>
-      <div class="media"><div class="video" data-video="lab4" data-title="Lab 4 Navigation video"></div><div class="shots"><figure data-shot><img src="images/lab4-1.png" alt="Programme list" loading="lazy"><figcaption>Programme list</figcaption></figure><figure data-shot><img src="images/lab4-2.png" alt="Details screen opened from the list" loading="lazy"><figcaption>Details screen opened from the list</figcaption></figure></div></div>
-      <div class="reflect"><h4>Reflection</h4><p>I learned to use a NavHost with routes, and to send a programme id inside the route, like details/3. The confusing part was the back stack, because Back sometimes returned to a page that should be gone. Using popUpTo helped me control where Back goes.</p>
-      <p class="links"><a data-link="lab4Folder">Open the Lab 4 folder</a></p></div>
-    </article>
-    <article class="entry" id="lab5">
-      <header><p class="num">Lab 5</p><h3>Room</h3><p class="desc">Accounts, programmes, donations and saved items stored on the phone.</p></header>
-      <div class="media"><div class="video" data-video="lab5" data-title="Lab 5 Room video"></div><div class="shots" style="grid-template-columns:repeat(1,1fr)"><figure data-shot><img src="images/lab5-1.png" alt="Donation history saved in Room" loading="lazy"><figcaption>Donation history saved in Room</figcaption></figure><figure class="wide" data-shot><img src="images/lab5-2.png" alt="Accounts table in Database Inspector" loading="lazy"><figcaption>Accounts table in Database Inspector</figcaption></figure></div></div>
-      <div class="reflect"><h4>Reflection</h4><p>I made four tables with Entity classes, a DAO for the queries and a repository between the DAO and the ViewModel. Watching a new row appear in Database Inspector after a donation made it clear what Room is doing. It also fixed the biggest problem in Project 1, where everything disappeared when the app closed.</p>
-      <p class="links"><a data-link="lab5Folder">Open the Lab 5 folder</a></p></div>
-    </article>
-</div></section>
+<main id="main">
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Mobile Programming · 2026</p>
+      <h1>Building a more <em>caring community.</em></h1>
+      <p>I am a Computer Science student at UKM. This e-Portfolio follows my Mobile Programming work, from my first Jetpack Compose screen to KindFund, a donation app that uses a database, cloud services, a web API and phone sensors.</p>
+      <p>My goal was to build an app that makes it easier for people to discover community aid programmes and understand where support is needed.</p>
+      <div class="hero-actions"><a class="button" href="#projects">Explore KindFund ↓</a><a class="button secondary" href="#labs">View lab work</a></div>
+      <div class="learning"><strong>My learning focus:</strong> UI design · Kotlin · Data management · Cloud integration</div>
+    </div>
+    <aside class="profile" aria-label="Student profile">
+      <div class="profile-heading"><div><h2>Student profile</h2><span style="font-size:.82rem;color:var(--muted)">Mobile Programming</span></div></div>
+      <dl>
+        <div><dt>Name</dt><dd>Insiya binti Juzar Ali</dd></div>
+        <div><dt>Matric number</dt><dd>A216554</dd></div>
+        <div><dt>Programme</dt><dd>Computer Science (Software)</dd></div>
+        <div><dt>Class</dt><dd>3DIP-CS, Set 3</dd></div>
+        <div><dt>Course</dt><dd>TM2213 · Mobile Programming</dd></div>
+        <div><dt>Instructor</dt><dd>Dr. Rimaniza Zainal Abidin</dd></div>
+        <div><dt>Portfolio title</dt><dd>A216554_Insiya_Rimaniza_Project2</dd></div>
+      </dl>
+      <div class="sdg"><strong>SDG 1 · No Poverty</strong><p>I chose this goal because many people want to help, but do not always know who needs support or where to start.</p></div>
+    </aside>
+  </div>
+</section>
 
-<section id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <p class="intro">The same app in two stages. Project 1 made it work, Project 2 made the data stay and reach other people.</p>
-  <ul class="jump"><li><a href="#project1">Project 1</a></li><li><a href="#project2">Project 2</a></li></ul>
-  
-    <article class="entry project" id="project1">
-      <header><p class="num">Project 1</p><h3>KindFund</h3><p class="desc">Lab 4 plus working features.</p></header>
-      <div class="media"><div class="video" data-video="project1" data-title="Project 1 VSR video"></div><div class="shots"><figure data-shot><img src="images/project1-1.png" alt="Home screen" loading="lazy"><figcaption>Home screen</figcaption></figure><figure data-shot><img src="images/project1-2.png" alt="Programme details with progress bar" loading="lazy"><figcaption>Programme details with progress bar</figcaption></figure><figure data-shot><img src="images/project1-3.png" alt="Donation slider" loading="lazy"><figcaption>Donation slider</figcaption></figure></div></div>
-      <div class="reflect"><h4>Problem statement</h4><p>Low-income families need food, clothing and basic items, but the groups that help them struggle to reach donors. Donors also have no simple place to find a programme and see how much it still needs.</p>
-      <h4>Proposed solution</h4><p>KindFund puts food, clothing and community programmes in one app, so a donor can choose one, donate and follow its progress.</p>
-      <h4>What it does</h4><ul><li>Browse and search aid programmes by category</li><li>Donate with a slider and see the progress bar move from red to green</li><li>Donation history and saved programmes for each account</li></ul>
-      <h4>Lessons learned</h4><p>One shared ViewModel kept every screen showing the same totals. My lecturer pointed out that anyone could choose the admin role at sign up, and that category should be a dropdown. Both comments shaped how I built Project 2.</p>
-      <p class="links"><a class="btn" data-link="project1GitHub">View on GitHub</a></p></div>
-    </article>
-    <article class="entry project" id="project2">
-      <header><p class="num">Project 2</p><h3>KindFund</h3><p class="desc">Lab 5 plus new screens, web API, sensors and cloud.</p></header>
-      <div class="media"><div class="video" data-video="project2" data-title="Project 2 VSR video"></div><div class="shots" style="grid-template-columns:repeat(3,1fr)"><figure data-shot><img src="images/project2-1.png" alt="Add Programme with camera, GPS and category dropdown" loading="lazy"><figcaption>Add Programme with camera, GPS and category dropdown</figcaption></figure><figure data-shot><img src="images/project2-2.png" alt="Live Impact page from the World Bank API" loading="lazy"><figcaption>Live Impact page from the World Bank API</figcaption></figure><figure data-shot><img src="images/project2-3.png" alt="Explore page with a programme added by an organiser" loading="lazy"><figcaption>Explore page with a programme added by an organiser</figcaption></figure><figure class="wide" data-shot><img src="images/project2-4.png" alt="Programme document in Firestore" loading="lazy"><figcaption>Programme document in Firestore</figcaption></figure></div></div>
-      <div class="reflect"><h4>Problem statement</h4><p>In Project 1 the data stayed on one phone and disappeared when the app closed, so an organiser could not really reach donors. Project 2 lets organisers post real programmes with a photo and location, and donors on other phones can see them.</p>
-      <h4>Proposed solution</h4><p>KindFund now saves data on the phone, shares organiser programmes through the cloud, and shows real figures on poverty and hunger beside them.</p>
-      <h4>What it does</h4><ul><li><b>Room</b> keeps accounts, donations and saved programmes on the phone</li><li><b>Firebase Firestore</b> shares organiser programmes and totals between phones</li><li><b>World Bank API</b> with Retrofit shows live poverty and hunger figures</li><li><b>Camera and GPS</b> add a programme photo and fill in the location</li></ul>
-      <h4>Lessons learned</h4><p>Each type of data needs its own place: private data in Room, shared data in Firestore and public figures from the API. I also learned that sensors and the internet can fail, so the app needs a message for no permission, no GPS and no connection.</p>
-      <p class="links"><a class="btn" data-link="project2GitHub">View on GitHub</a></p></div>
-    </article>
-</div></section>
+<section id="labs" class="content">
+  <div class="wrap">
+    <div class="section-head"><p class="section-kicker">Practice and progress</p><h2>Lab work</h2><p>Five practical labs that helped me build KindFund step by step, starting with the interface and moving towards navigation and local data storage.</p></div>
+    <ul class="jump"><li><a href="#lab1">Lab 1 · UI</a></li><li><a href="#lab2">Lab 2 · Interaction</a></li><li><a href="#lab3">Lab 3 · Material Design</a></li><li><a href="#lab4">Lab 4 · Navigation</a></li><li><a href="#lab5">Lab 5 · Room</a></li></ul>
+    <div class="cards" id="lab-cards"></div>
+  </div>
+</section>
 
-<section id="reflection"><div class="wrap text">
-  <h2>Reflection and learning journey</h2>
-  <h3>Growth from Lab 1 to Project 2</h3>
-  <p>In Lab 1 I was only placing text and pictures on one screen. By Project 2, one donation is saved in Room, added to the total in Firestore and shown on every screen without me refreshing anything. The biggest change is how I think: I now ask where the data lives first, then I build the screen.</p>
-  <h3>Challenges</h3>
-  <p>State was the hardest idea at the start, and the back stack was the hardest part of navigation. In Project 2 it was keeping Room and Firestore the same. The app listens to Firestore and copies changes into Room, so the screens only need to read from one place.</p>
-  <h3>SDG impact</h3>
-  <p>KindFund cannot end poverty, but it can make helping easier. A small group can post a programme with a real photo and location, and a donor can see what is still needed. The Live Impact page shows national figures beside it, so the donation feels connected to a real problem.</p>
-  <h3>What I would do next</h3>
-  <p>I would move login to Firebase Authentication, because accounts are still only on one phone, and I would let KindFund check each organiser before they can post.</p>
-</div></section>
+<section id="projects" class="content">
+  <div class="wrap">
+    <div class="section-head"><p class="section-kicker">Putting it together</p><h2>KindFund projects</h2><p>The app developed in two stages. Project 1 focused on the main donation experience, while Project 2 expanded how information is stored and shared.</p></div>
+    <ul class="jump"><li><a href="#project1">Project 1</a></li><li><a href="#project2">Project 2</a></li></ul>
+    <div class="cards" id="project-cards"></div>
+  </div>
+</section>
 
-<section id="skills"><div class="wrap">
-  <h2>Skills and tech stack</h2>
-  <div class="scroll"><table><thead><tr><th scope="col">Area</th><th scope="col">What I used it for</th></tr></thead><tbody>
-    <tr><th scope="row">Kotlin</th><td>All app code, with coroutines and Flow for slow work</td></tr>
-    <tr><th scope="row">Jetpack Compose, Material 3</th><td>Screens, theme, cards, sliders, dropdown and dialogs</td></tr>
-    <tr><th scope="row">Navigation Compose</th><td>Routes, passing an id, controlling the back stack</td></tr>
-    <tr><th scope="row">ViewModel, Repository</th><td>One shared source of data for all screens</td></tr>
-    <tr><th scope="row">Room</th><td>Four tables saved on the phone</td></tr>
-    <tr><th scope="row">Retrofit, Gson</th><td>Live figures from the World Bank API</td></tr>
-    <tr><th scope="row">Firebase Firestore</th><td>Programmes shared between phones</td></tr>
-    <tr><th scope="row">Camera, GPS</th><td>Programme photo and location</td></tr>
-    <tr><th scope="row">Android Studio, GitHub</th><td>Testing, Database Inspector, sharing code</td></tr>
-  </tbody></table></div>
-</div></section>
+<section id="reflection" class="content">
+  <div class="wrap">
+    <div class="section-head"><p class="section-kicker">Looking back</p><h2>Reflection &amp; learning journey</h2><p>What changed from my first Compose screen to a more complete mobile application.</p></div>
+    <div class="journey"><p>In Lab 1 I was only placing text and pictures on one screen. By Project 2, a donation can be saved in Room, shared through Firestore and reflected across the app. The biggest change is how I approach development: I now think about where the data should live before building the screen. I also learned that a feature is not complete just because it works once. It needs to handle situations such as missing permissions, unavailable GPS and no internet connection.</p></div>
+    <div class="journey-points">
+      <div class="journey-point"><strong>At the beginning</strong><span>Learning layouts, composables, spacing and basic interactions.</span></div>
+      <div class="journey-point"><strong>What challenged me</strong><span>Managing state, navigation and keeping local and cloud data consistent.</span></div>
+      <div class="journey-point"><strong>What comes next</strong><span>Firebase Authentication and a proper organiser verification process.</span></div>
+    </div>
+    <div style="margin-top:30px"><h3>SDG impact</h3><p style="max-width:850px;color:var(--muted)">KindFund cannot end poverty, but it can make helping easier. A community group can share a programme with a photo and location, while donors can browse what is available and see its progress. The Live Impact page also presents wider poverty and hunger figures to give the issue more context.</p></div>
+  </div>
+</section>
 
-<section id="resources"><div class="wrap text">
-  <h2>Resources and references</h2>
-  <ul>
-    <li><a href="https://developer.android.com/courses/android-basics-compose/course">Android Basics with Compose</a></li>
-    <li><a href="https://developer.android.com/training/data-storage/room">Room documentation</a></li>
-    <li><a href="https://square.github.io/retrofit/">Retrofit</a></li>
-    <li><a href="https://firebase.google.com/docs/firestore">Firebase Firestore documentation</a></li>
-    <li><a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392">World Bank Indicators API</a></li>
-    <li><a href="https://sdgs.un.org/goals/goal1">United Nations: SDG 1, No Poverty</a></li>
-  </ul>
-  <h3 id="foldersTitle">Labs and project folders</h3>
-  <ul id="folders"></ul>
-  <h3>AI assistance</h3>
-  <p>I used Claude (Anthropic) to help with ideas, coding, checking errors and preparing this page. I ran and tested the app myself.</p>
-  <p>KindFund is a student project. Payments are simulated and no real money is moved.</p>
-</div></section>
+<section id="skills" class="content">
+  <div class="wrap">
+    <div class="section-head"><p class="section-kicker">Tools I practised with</p><h2>Skills &amp; tech stack</h2><p>Technologies used throughout the labs and KindFund projects.</p></div>
+    <div class="skill-grid">
+      <article class="skill"><div class="skill-icon">K</div><h3>Kotlin</h3><p>App logic, data classes, functions, coroutines and Flow.</p></article>
+      <article class="skill"><div class="skill-icon">UI</div><h3>Jetpack Compose &amp; Material 3</h3><p>Responsive screens, themes, cards, sliders, dropdowns and dialogs.</p></article>
+      <article class="skill"><div class="skill-icon">↗</div><h3>Navigation Compose</h3><p>Screen routes, passing IDs and managing the back stack.</p></article>
+      <article class="skill"><div class="skill-icon">DB</div><h3>Room Database</h3><p>Entities, DAOs and local data storage on the device.</p></article>
+      <article class="skill"><div class="skill-icon">API</div><h3>Retrofit &amp; Gson</h3><p>Retrieving poverty and hunger indicators from the World Bank API.</p></article>
+      <article class="skill"><div class="skill-icon">☁</div><h3>Firebase Firestore</h3><p>Sharing organiser programmes and totals between devices.</p></article>
+      <article class="skill"><div class="skill-icon">⌖</div><h3>Camera &amp; GPS</h3><p>Adding a programme photo and retrieving its location.</p></article>
+      <article class="skill"><div class="skill-icon">MV</div><h3>ViewModel &amp; Repository</h3><p>Keeping app data organised and accessible across screens.</p></article>
+      <article class="skill"><div class="skill-icon">GH</div><h3>Android Studio &amp; GitHub</h3><p>Building, testing, debugging and managing project code.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="resources" class="content">
+  <div class="wrap">
+    <div class="section-head"><p class="section-kicker">Useful links</p><h2>Resources &amp; references</h2><p>Documentation and project links used while developing KindFund.</p></div>
+    <div class="resource-grid">
+      <div class="resource-box"><h3>Documentation and references</h3><ul>
+        <li><a href="https://developer.android.com/courses/android-basics-compose/course" target="_blank" rel="noopener">Android Basics with Compose</a></li>
+        <li><a href="https://developer.android.com/training/data-storage/room" target="_blank" rel="noopener">Android Room documentation</a></li>
+        <li><a href="https://square.github.io/retrofit/" target="_blank" rel="noopener">Retrofit documentation</a></li>
+        <li><a href="https://firebase.google.com/docs/firestore" target="_blank" rel="noopener">Firebase Firestore documentation</a></li>
+        <li><a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392" target="_blank" rel="noopener">World Bank Indicators API</a></li>
+        <li><a href="https://sdgs.un.org/goals/goal1" target="_blank" rel="noopener">United Nations · SDG 1: No Poverty</a></li>
+      </ul></div>
+      <div class="resource-box"><h3>Labs and project folders</h3><ul id="source-links"></ul><h3 style="margin-top:24px">AI assistance acknowledgement</h3><p>I used Claude (Anthropic) to help with ideas, coding, checking errors and preparing this page. I ran and tested the app myself.</p><p>KindFund is a student project. Payments are simulated and no real money is moved.</p></div>
+    </div>
+  </div>
+</section>
 </main>
+<footer><div class="wrap footer-inner"><span>© 2026 · Insiya binti Juzar Ali · A216554</span><span>KindFund · Mobile Programming · SDG 1: No Poverty</span></div></footer>
 
-<footer><div class="wrap"><p>Insiya binti Juzar Ali, A216554, 2026</p></div></footer>
+<dialog id="image-dialog"><div class="dialog-head"><p id="image-title">Screenshot preview</p><button class="dialog-close" type="button">Close ✕</button></div><img id="image-preview" alt=""></dialog>
 
 <script>
-const missing = [];
-const isLocal = location.protocol === "file:"; // the yellow helper only shows on your laptop, not online
+const LINKS = {
+  lab1:"https://youtu.be/1RRD-usVuJA",
+  lab2:"https://youtu.be/0iFIUdVShQQ",
+  lab3:"https://youtu.be/ERWPkw3sres",
+  lab4:"https://youtu.be/JS55kdIX_Yk",
+  lab5:"https://youtu.be/LV62Jdgg3EA",
+  project1:"https://youtu.be/vHGpxEaapuA",
+  project2:"https://youtu.be/CgZQZ52RE8s",
+  project1GitHub:"https://github.com/insiiy/A216554_Rimaniza_Project1",
+  project2GitHub:"https://github.com/insiiy/A216554_Rimaniza_Project2",
+  lab1Folder:"https://drive.google.com/file/d/1CuH7_5U4mwVbY6BLohW6oZ0zQ-bjK9NO/view",
+  lab2Folder:"https://drive.google.com/file/d/14PfXL4Ec-ToDtZwiZSwADrLXxv0X-sRI/view",
+  lab3Folder:"",
+  lab4Folder:"https://drive.google.com/file/d/1y1x37TJcuzunkm2PU6zxFbODnbnMANEM/view?usp=sharing",
+  lab5Folder:"https://drive.google.com/file/d/1Lw-kMPNL9QRTjY-MtuKEMKdQLyvJ60st/view"
+};
 
-// get the video id from any type of youtube link
-function videoId(url) {
-  const m = url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);
-  return m ? m[1] : "";
+const LABS = [
+ {id:"lab1",label:"Lab 1",title:"UI",description:"The first KindFund home screen, built with Jetpack Compose.",reflection:"I learned to build a screen from small composables such as Text, Image, Card, Row and Column instead of dragging views. The hard part was spacing, because the order of modifiers changes the result. After this lab I started planning a screen as rows and columns before typing any code.",shots:[["images/lab1-1.png","Home screen layout"],["images/lab1-2.png","Programme card on the home screen"]]},
+ {id:"lab2",label:"Lab 2",title:"Interaction",description:"Buttons and text input that react when the user taps or types.",reflection:"My video shows the first version, which had a help request box. After the demo I was asked to change it to a search bar. I used remember and mutableStateOf to keep the search text, so when I type, the value changes and Compose updates the screen by itself. Making the change live helped me understand state better than only following the lab steps.",shots:[["images/lab2-1.png","Search bar added after the demo"],["images/lab2-2.png","Programme details opened with one tap"]]},
+ {id:"lab3",label:"Lab 3",title:"Material Design",description:"One colour scheme and one set of text styles for the whole app.",reflection:"I followed one colour from Color.kt, into Theme.kt, then onto the screen. I also found that writing fontSize directly on a Text overrides the theme, so changing Type.kt looked like it did nothing. Now I know to check for that first when a theme change does not show.",shots:[["images/lab3-1.png","Dark theme"],["images/lab3-2.png","Light theme"]]},
+ {id:"lab4",label:"Lab 4",title:"Navigation",description:"Several screens connected with Navigation Compose.",reflection:"I learned to use a NavHost with routes, and to send a programme id inside the route, like details/3. The confusing part was the back stack, because Back sometimes returned to a page that should be gone. Using popUpTo helped me control where Back goes.",shots:[["images/lab4-1.png","Programme list"],["images/lab4-2.png","Details screen opened from the list"]]},
+ {id:"lab5",label:"Lab 5",title:"Room",description:"Accounts, programmes, donations and saved items stored on the phone.",reflection:"I made four tables with Entity classes, a DAO for the queries and a repository between the DAO and the ViewModel. Watching a new row appear in Database Inspector after a donation made it clear what Room is doing. It also fixed the biggest problem in Project 1, where everything disappeared when the app closed.",shots:[["images/lab5-1.png","Donation history saved in Room"],["images/lab5-2.png","Accounts table in Database Inspector"]]}
+];
+
+const PROJECTS = [
+ {id:"project1",label:"Project 1",title:"KindFund - Community Aid Directory",description:"Lab 4 plus the main donation and programme features.",problem:"Low-income families need food, clothing and basic items, but the groups that help them struggle to reach donors. Donors also have no simple place to find a programme and see how much it still needs.",solution:"KindFund puts food, clothing and community programmes in one app, so a donor can choose one, donate and follow its progress.",features:["Browse and search aid programmes by category","Donate with a slider and see the progress bar move from red to green","Donation history and saved programmes for each account"],reflection:"One shared ViewModel kept every screen showing the same totals. My lecturer pointed out that anyone could choose the admin role at sign up, and that category should be a dropdown. Both comments shaped how I built Project 2.",repo:"project1GitHub",shots:[["images/project1-1.png","Home screen"],["images/project1-2.png","Programme details with progress bar"],["images/project1-3.png","Donation slider"]]},
+ {id:"project2",label:"Project 2",title:"KindFund - Connected Community Aid App",description:"Lab 5 plus new screens, web API, sensors and cloud services.",problem:"In Project 1 the data stayed on one phone and disappeared when the app closed, so an organiser could not really reach donors. Project 2 lets organisers post real programmes with a photo and location, and donors on other phones can see them.",solution:"KindFund now saves data on the phone, shares organiser programmes through the cloud, and shows real figures on poverty and hunger beside them.",features:["Room keeps accounts, donations and saved programmes on the phone","Firebase Firestore shares organiser programmes and totals between phones","World Bank API with Retrofit shows live poverty and hunger figures","Camera and GPS add a programme photo and fill in the location"],reflection:"Each type of data needs its own place: private data in Room, shared data in Firestore and public figures from the API. I also learned that sensors and the internet can fail, so the app needs a message for no permission, no GPS and no connection.",repo:"project2GitHub",shots:[["images/project2-1.png","Add Programme with camera, GPS and category dropdown"],["images/project2-2.png","Live Impact page from the World Bank API"],["images/project2-3.png","Explore page with a programme added by an organiser"],["images/project2-4.png","Programme document in Firestore"]]}
+];
+
+function youtubeId(value){
+ try{const u=new URL(value);const host=u.hostname.replace(/^www\./,"");let id="";
+ if(host==="youtu.be")id=u.pathname.split("/").filter(Boolean)[0]||"";
+ else if(["youtube.com","m.youtube.com","youtube-nocookie.com"].includes(host)){const p=u.pathname.split("/").filter(Boolean);id=p[0]==="watch"?u.searchParams.get("v")||"":["embed","shorts","live"].includes(p[0])?p[1]||"": "";}
+ return /^[\w-]{11}$/.test(id)?id:"";
+ }catch{return ""}
 }
-
-document.querySelectorAll("[data-video]").forEach(box => {
-  const url = LINKS[box.dataset.video].trim(), id = videoId(url);
-  if (!id) { missing.push(box.dataset.video + " video"); box.textContent = "Video not added yet"; return; }
-  const f = document.createElement("iframe");
-  f.src = "https://www.youtube.com/embed/" + id;
-  f.title = box.dataset.title; f.loading = "lazy"; f.allowFullscreen = true;
-  f.referrerPolicy = "strict-origin-when-cross-origin";
-  f.allow = "encrypted-media; picture-in-picture; fullscreen";
-  box.replaceChildren(f);
-  const p = document.createElement("p"), a = document.createElement("a");
-  a.href = "https://youtu.be/" + id; a.textContent = "Watch on YouTube"; p.append(a); p.style.margin = "8px 0 0";
-  box.after(p);
-});
-
-const names = {lab1Folder:"Lab 1", lab2Folder:"Lab 2", lab3Folder:"Lab 3", lab4Folder:"Lab 4", lab5Folder:"Lab 5", project1GitHub:"Project 1", project2GitHub:"Project 2"};
-document.querySelectorAll("[data-link]").forEach(a => {
-  const url = LINKS[a.dataset.link].trim();
-  if (url) a.href = url; else { missing.push(names[a.dataset.link] + " link"); a.parentElement.hidden = true; }
-});
-for (const k in names) if (LINKS[k].trim()) {
-  const li = document.createElement("li"), a = document.createElement("a");
-  a.href = LINKS[k].trim(); a.textContent = names[k]; li.append(a); document.getElementById("folders").append(li);
-}
-
-// tap a screenshot to open it full size. missing ones are hidden online
-document.querySelectorAll("[data-shot] img").forEach(img => {
-  img.onclick = () => window.open(img.src, "_blank");
-  const gone = () => {
-    const fig = img.closest("figure"), name = img.getAttribute("src");
-    if (!isLocal) { fig.hidden = true; return; }
-    missing.push(name); fig.className = "todo"; fig.textContent = "Add " + name + " (" + img.alt + ")"; showBar();
-  };
-  if (img.complete && !img.naturalWidth) gone(); else img.onerror = gone;
-  img.loading = "eager";
-});
-
-if (!document.querySelector("#folders li")) document.getElementById("foldersTitle").hidden = true;
-
-function showBar() {
-  if (!isLocal || !missing.length) return;
-  let bar = document.getElementById("checkbar");
-  if (!bar) { bar = document.createElement("div"); bar.id = "checkbar"; document.body.prepend(bar); }
-  bar.textContent = "Still to add (" + missing.length + "): " + missing.join(", ");
-}
-showBar();
+function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
+function makeVideo(entry){const box=node("div","video");const id=youtubeId(LINKS[entry.id]);if(id){const f=node("iframe");f.src="https://www.youtube.com/embed/"+id;f.title=entry.label+" video";f.loading="lazy";f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";box.append(f)}else{const empty=node("div","video-empty");empty.append(node("strong",null,"Video not added yet"),node("span",null,"Add the YouTube URL in the LINKS section."));box.append(empty)}return box}
+const dialog=document.getElementById("image-dialog"),preview=document.getElementById("image-preview"),imageTitle=document.getElementById("image-title");
+dialog.querySelector(".dialog-close").addEventListener("click",()=>dialog.close());
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+function makeGallery(entry){const gallery=node("div","gallery"+(entry.shots.length===1?" single":entry.shots.length===4?" four":""));entry.shots.forEach(([src,caption])=>{const fig=node("figure"),a=node("a","shot");a.href=src;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open screenshot: "+caption);const empty=node("div","shot-empty");empty.append(node("strong",null,"Screenshot preview"),node("span",null,src));const img=node("img");img.alt=caption;img.loading="lazy";img.hidden=true;img.addEventListener("load",()=>{img.hidden=false;empty.hidden=true});img.addEventListener("error",()=>{img.hidden=true;empty.hidden=false});img.addEventListener("click",e=>{if(!img.hidden&&typeof dialog.showModal==="function"){e.preventDefault();imageTitle.textContent=caption;preview.src=src;preview.alt=caption;dialog.showModal()}});img.src=src;a.append(empty,img);fig.append(a,node("figcaption",null,caption));gallery.append(fig)});return gallery}
+function makeMedia(entry){const grid=node("div","media-grid"),videoPanel=node("div"),galleryPanel=node("div");videoPanel.append(node("h4","media-title","Video demonstration"),makeVideo(entry));const id=youtubeId(LINKS[entry.id]);if(id){const link=node("a","video-link","Watch on YouTube ↗");link.href="https://youtu.be/"+id;link.target="_blank";link.rel="noopener noreferrer";videoPanel.append(link)}galleryPanel.append(node("h4","media-title","Screenshots"),makeGallery(entry));grid.append(videoPanel,galleryPanel);return grid}
+function makeLab(entry){const article=node("article","card");article.id=entry.id;const head=node("div","card-head"),top=node("div","card-top");top.append(node("span","tag",entry.label),node("h3",null,entry.title));head.append(top,node("p","description",entry.description));const body=node("div","card-body");body.append(makeMedia(entry));const reflection=node("div","reflection");reflection.append(node("h4",null,"What I learned"),node("p",null,entry.reflection));body.append(reflection);const folder=LINKS[entry.id+"Folder"];if(folder){const p=node("p","resource-link"),a=node("a",null,"Open "+entry.label+" folder ↗");a.href=folder;a.target="_blank";a.rel="noopener noreferrer";p.append(a);body.append(p)}article.append(head,body);return article}
+function makeProject(entry){const article=node("article","card project-card");article.id=entry.id;const head=node("div","card-head"),top=node("div","card-top");top.append(node("span","tag",entry.label),node("h3",null,entry.title));head.append(top,node("p","description",entry.description));const body=node("div","card-body"),overview=node("div","project-overview");const problem=node("div","info-panel");problem.append(node("h4",null,"Problem statement"),node("p",null,entry.problem));const solution=node("div","info-panel");solution.append(node("h4",null,"Proposed solution"),node("p",null,entry.solution));overview.append(problem,solution);body.append(overview,node("h4","media-title","Main features"));const list=node("ul","feature-list");entry.features.forEach(f=>list.append(node("li",null,f)));body.append(list);body.append(makeMedia(entry));const reflection=node("div","reflection project-reflection");reflection.append(node("h4",null,"Lessons learned"),node("p",null,entry.reflection));body.append(reflection);const repo=node("div","repo-row"),a=node("a","button","View project on GitHub ↗");a.href=LINKS[entry.repo];a.target="_blank";a.rel="noopener noreferrer";repo.append(a);body.append(repo);article.append(head,body);return article}
+LABS.forEach(x=>document.getElementById("lab-cards").append(makeLab(x)));
+PROJECTS.forEach(x=>document.getElementById("project-cards").append(makeProject(x)));
+const folders=[["lab1Folder","Lab 1"],["lab2Folder","Lab 2"],["lab3Folder","Lab 3"],["lab4Folder","Lab 4"],["lab5Folder","Lab 5"],["project1GitHub","Project 1 GitHub"],["project2GitHub","Project 2 GitHub"]];
+folders.forEach(([key,label])=>{if(LINKS[key]){const li=node("li"),a=node("a",null,label);a.href=LINKS[key];a.target="_blank";a.rel="noopener noreferrer";li.append(a);document.getElementById("source-links").append(li)}});
+if(!document.querySelector("#source-links li"))document.getElementById("source-links").innerHTML="<li>Project links will be added here.</li>";
+// Keep navigation usable on small screens and highlight the current section.
+const navLinks=[...document.querySelectorAll("nav a")];
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.removeAttribute("aria-current"));const active=navLinks.find(a=>a.getAttribute("href")==="#"+entry.target.id);if(active)active.setAttribute("aria-current","location")}}),{rootMargin:"-30% 0px -60% 0px"});
+document.querySelectorAll("main section[id]").forEach(section=>observer.observe(section));
 </script>
 </body>
 </html>
